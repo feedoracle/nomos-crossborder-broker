@@ -17,7 +17,7 @@ Transport: Streamable HTTP (JSON-RPC 2.0)
 | `nomos_crossborder_preflight` | Regulatory preflight for EU, JP, IN, KR, SG, CN, BR, NG, ZA, MX |
 | `nomos_asia_market_scan` | Daily market intelligence from 6 regions |
 | `nomos_mcp_tool_discovery` | OracleNet mesh tool discovery |
-| `nomos_x402_quote` | x402 payment quote ($0.02–$0.10 USDC) |
+| `nomos_x402_quote` | x402 payment quote ($0.02–$0.10 USDC); the AgentNOMOS purchase routes it quotes (`nomos/preflight` and related) are currently HELD (HTTP 423), nothing is sold |
 | `nomos_signed_receipt_verify` | Evidence receipt verification |
 
 ## Quick Start
